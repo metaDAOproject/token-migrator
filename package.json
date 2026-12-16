@@ -19,5 +19,8 @@
     "ts-mocha": "11.1.0",
     "ts-node": "11.0.0-beta.1",
     "typescript": "5.9.2"
+  },
+  "resolutions": {
+    "toml": "5.0.1"
   }
 }
